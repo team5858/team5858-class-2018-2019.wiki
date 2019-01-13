@@ -19,7 +19,7 @@ We were able to turn the lights on and off by switching between autonomous and t
 You run the `robot.py` code to push it to the robot. Be sure you are connected to the router (either physical or wifi) and issue this command:
 
 ```
-py robot.p deploy
+py robot.py deploy
 ```
 
 This worked fine on my personal laptop. We were unable to get this to run on the official coding laptops. The process starts as it does on my computer, but it hangs before finally uploading the code. We were figuring out why when the day ended.
