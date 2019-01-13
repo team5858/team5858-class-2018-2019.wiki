@@ -2,6 +2,7 @@
 
 ## January 12, 2019
 
+### Code Team
 Over the day today Garland, Allison, and Thomas wired up three demo boards on plywood. Each board has two different kinds of CTR CAN bus motor controllers (four total each board).
 
 Erin, Cedric, Jayden, and Topher worked to upload the latest firmware to the boards.
@@ -36,6 +37,12 @@ TODO:
 
 ## January 10, 2019
 
+### Code Team
+
+We continued to update the RoboRIO and radios to 2019.
+
 ## January 8, 2019
 
 ## January 7, 2019
+
+Chris got the team discussing strategy and goals.
