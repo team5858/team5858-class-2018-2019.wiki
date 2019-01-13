@@ -33,3 +33,9 @@ TODO:
   - Figure out how to run all three boards at the same time (they try and broadcast the same wireless SSID).
   - Figure out why the upload doesn't work from the official laptops but does from mine
   - Continue the "hello world" process by mapping the LEDs to buttons on the controller
+
+## January 10, 2019
+
+## January 8, 2019
+
+## January 7, 2019
