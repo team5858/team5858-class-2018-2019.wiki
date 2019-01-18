@@ -1,5 +1,24 @@
 # Build Season
 
+## January 18, 2019
+
+We didn't push the code changes we made to the repo (yet). When we do, here is some documentation for the drivetrain
+subsystem:
+
+We use the CAN bus motor controllers from CTRE:
+
+## Talon SRX
+
+https://www.vexrobotics.com/217-8080.html
+
+https://www.vexrobotics.com/217-8080.html#Docs_&_Downloads
+
+## Victor SPX
+
+https://www.vexrobotics.com/217-9191.html
+
+https://www.vexrobotics.com/217-9191.html#Docs_&_Downloads
+
 ## January 17, 2019
 
 We worked a tiny bit on fixing some buzzer/lights for another teacher.
