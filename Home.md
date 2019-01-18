@@ -1,8 +1,16 @@
 # Build Season
 
+## January 17, 2019
+
+We worked a tiny bit on fixing some buzzer/lights for another teacher.
+
+We got the CTRE motor libraries imported into our code. The hardest part was finding the correct names of things. Hopefully
+Saturday we'll get some motors turning.
+
+## January 15, 2019
 ## January 14, 2019
 
-## January 12, 2019
+## January 12, 2019 (Saturday)
 
 ### Code Team
 Over the day today Garland, Allison, and Thomas wired up three demo boards on plywood. Each board has two different kinds of CTR CAN bus motor controllers (four total each board).
